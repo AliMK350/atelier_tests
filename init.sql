@@ -1,0 +1,2 @@
+CREATE TABLE users (id SERIAL PRIMARY KEY, nom TEXT NOT NULL);
+INSERT INTO users (nom) VALUES ('Alice');
