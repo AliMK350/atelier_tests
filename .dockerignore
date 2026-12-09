@@ -3,3 +3,6 @@ coverage
 playwright-report
 test-results
 .git
+.env
+*.log
+.scannerwork
